@@ -336,7 +336,7 @@ const researchWorks: ResearchWork[] = [
         title: "Digital Harf: A Clinically Integrated Multimodal AI System for Pervasive Arabic Speech and Language Therapy",
         venue: {
             href: "https://chi2027.acm.org/",
-            name: "Targeting CHI 2027",
+            name: "Submitted to CHI 2027",
         },
     },
     {
