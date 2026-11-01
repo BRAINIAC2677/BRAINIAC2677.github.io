@@ -6,7 +6,6 @@ export const academicProfile: AcademicProfile = {
         [
             { text: "I am an AI Research Engineer at the " },
             {
-                href: "https://ai.modhs.med.sa/en",
                 text: "AI Innovation Hub, Ministry of Defence Health Services",
             },
             {
@@ -158,7 +157,6 @@ export const academicUpdates: AcademicUpdate[] = [
         content: [
             { text: "Joined the " },
             {
-                href: "https://ai.modhs.med.sa/en",
                 text: "Ministry of Defence AI Innovation Hub",
             },
             { text: " as an AI Research Engineer." },
@@ -671,7 +669,6 @@ export const academicExperience: AcademicExperience[] = [
             ],
         ],
         institution: "AI Innovation Hub, Ministry of Defence Health Services",
-        institutionUrl: "https://ai.modhs.med.sa/en",
         location: "Saudi Arabia",
         period: "Apr 2025 — Present",
         role: "AI Research Engineer",
