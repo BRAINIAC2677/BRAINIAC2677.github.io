@@ -25,7 +25,7 @@
 />
 
 <main>
-    <HeroSection profile={academicProfile} />
+    <HeroSection profile={academicProfile} work={selectedResearch} />
     <ResearchSection work={selectedResearch} />
     <NewsSection updates={academicUpdates} />
     <ExperienceSection experience={academicExperience} />

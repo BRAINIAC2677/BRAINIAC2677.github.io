@@ -76,7 +76,7 @@ export const academicProfile: AcademicProfile = {
         "AI for Healthcare & High-Stakes Domains",
     ],
     researchStatement:
-        "I aim to build reliable, human-centered multimodal AI that learns how complex systems change over time from fragmented observations and recognizes when it needs more evidence or human judgment. Healthcare is my primary application, with broader interests in other high-stakes settings.",
+        "I aim to build reliable, human-centered multimodal AI that models evolving complex systems from fragmented observations, with a focus on grounded reasoning, uncertainty, and real-world evaluation in healthcare and other high-stakes domains.",
     role: "AI Research Engineer",
     scholarUrl: "https://scholar.google.com/citations?user=nDhZSTQAAAAJ",
     status: "Open to Fall 2027 PhD opportunities",

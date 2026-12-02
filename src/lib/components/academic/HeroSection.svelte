@@ -1,11 +1,13 @@
 <script lang="ts">
     import portrait from "$lib/images/asif-dp.jpg";
-    import type { AcademicProfile } from "$lib/interfaces/academic";
     import AcademicLink from "$lib/components/academic/AcademicLink.svelte";
+    import type { AcademicProfile, ResearchWork } from "$lib/interfaces/academic";
     import WanderingLine from "$lib/components/academic/WanderingLine.svelte";
     import ProfileLinkIcon from "$lib/components/academic/ProfileLinkIcon.svelte";
+    import ResearchSnapshot from "$lib/components/academic/ResearchSnapshot.svelte";
 
     export let profile: AcademicProfile;
+    export let work: ResearchWork[];
 </script>
 
 <section id="top" class="profile page-shell">
@@ -38,6 +40,22 @@
             </a>
         </nav>
 
+    </div>
+
+    <div class="profile__content">
+        <section class="profile__research" aria-labelledby="research-interest-heading">
+            <h2 id="research-interest-heading">Research Interest</h2>
+            <p>{profile.researchStatement}</p>
+            <div class="profile__research-interests" aria-label="Research interest areas">
+                {#each profile.researchInterests as interest, index}
+                    {#if index > 0}<span aria-hidden="true">·</span>{/if}
+                    <strong>{interest}</strong>
+                {/each}
+            </div>
+        </section>
+
+        <ResearchSnapshot {work} />
+
         <div class="profile__biography">
             {#each profile.biography as paragraph}
                 <p>
@@ -51,25 +69,13 @@
                 </p>
             {/each}
         </div>
-
-        <section class="profile__research" aria-labelledby="research-interest-heading">
-            <h2 id="research-interest-heading">Research Interest</h2>
-            <p>{profile.researchStatement}</p>
-            <div class="profile__research-interests" aria-label="Research interest areas">
-                {#each profile.researchInterests as interest, index}
-                    {#if index > 0}<span aria-hidden="true">·</span>{/if}
-                    <strong>{interest}</strong>
-                {/each}
-            </div>
-        </section>
-
     </div>
 
     <aside class="profile__aside">
         <figure>
             <img src={portrait} alt="Asif Azad" />
         </figure>
-        <WanderingLine />
+        <div class="profile__animation"><WanderingLine /></div>
     </aside>
 </section>
 
@@ -77,10 +83,14 @@
     .profile {
         display: grid;
         grid-template-columns: minmax(0, 1fr) 14.5rem;
-        gap: clamp(2.5rem, 7vw, 5.5rem);
+        grid-template-areas: "intro aside" "content aside";
+        gap: 0.75rem clamp(2rem, 6vw, 5rem);
         align-items: start;
         padding-top: clamp(1.45rem, 3vw, 2.35rem);
     }
+
+    .profile__introduction { grid-area: intro; }
+    .profile__content { grid-area: content; min-width: 0; }
 
     .profile__role {
         color: var(--accent);
@@ -116,9 +126,7 @@
     .profile__biography {
         display: grid;
         gap: 0.55rem;
-        margin-top: 1.05rem;
-        padding-top: 0.85rem;
-        border-top: 1px solid var(--border-strong);
+        margin-top: 0.75rem;
     }
 
     .profile__biography p {
@@ -129,8 +137,7 @@
     }
 
     .profile__research {
-        margin-top: 0.75rem;
-        padding: 0.75rem 0.9rem 0.72rem;
+        padding: 0.65rem 0.85rem;
         border-left: 2px solid var(--accent);
         background: color-mix(in srgb, var(--surface) 82%, transparent);
     }
@@ -204,6 +211,7 @@
     }
 
     .profile__aside {
+        grid-area: aside;
         display: grid;
         gap: 2rem;
         align-items: start;
@@ -226,22 +234,19 @@
 
     @media (max-width: 700px) {
         .profile {
-            grid-template-columns: 1fr;
-            gap: 1.55rem;
-            padding-top: 1.25rem;
+            grid-template-columns: minmax(0, 1fr) clamp(3.6rem, 17vw, 6rem);
+            grid-template-areas: "intro aside" "content content";
+            gap: 0.65rem 0.6rem;
+            padding-top: 0.85rem;
         }
 
         .profile__aside {
-            grid-row: 1;
-            width: calc(100% + var(--page-gutter));
-            max-width: 24rem;
-            grid-template-columns: minmax(8.75rem, 10.5rem) minmax(8rem, 1fr);
-            gap: 1.6rem;
-            align-items: center;
+            align-self: start;
+            margin-top: 0.3rem;
         }
 
-        .profile__introduction {
-            grid-row: 2;
-        }
+        .profile__animation { display: none; }
+        h1 { font-size: clamp(2.3rem, 10vw, 3.5rem); }
+        .profile__links { gap: 0.24rem; margin-top: 0.35rem; }
     }
 </style>
