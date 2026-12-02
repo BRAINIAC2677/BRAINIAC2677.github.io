@@ -5,8 +5,7 @@
 
     export let work: ResearchWork[];
 
-    $: firstAuthorCount = work.filter(({ authorship }) => authorship === "First author").length;
-    $: coFirstAuthorCount = work.filter(({ authorship }) => authorship === "Co-first author").length;
+    $: firstAuthorPublicationCount = work.filter(({ authorship, status }) => authorship && status !== "Preprint").length;
     $: q1JournalCount = work.filter(({ venueSignals }) => venueSignals?.some(({ label }) => label.includes("Q1"))).length;
     $: icoreAVenueCount = work.filter(({ venueSignals }) => venueSignals?.some(({ label }) => label.includes("ICORE A"))).length;
     $: bestPaperNominationCount = work.filter(({ distinction }) => distinction?.includes("Best Paper")).length;
@@ -19,8 +18,7 @@
     />
 
     <div class="publication-summary" aria-label="Publication highlights">
-        <span><strong>{firstAuthorCount}</strong> first-author papers</span>
-        <span><strong>{coFirstAuthorCount}</strong> co-first-author paper</span>
+        <span><strong>{firstAuthorPublicationCount}</strong> first-author publications</span>
         <span><strong>{q1JournalCount}</strong> Q1 journal papers</span>
         <span><strong>{icoreAVenueCount}</strong> ICORE A venue papers</span>
         <span><strong>{bestPaperNominationCount}</strong> best-paper nomination</span>

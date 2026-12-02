@@ -4,7 +4,9 @@ export const academicProfile: AcademicProfile = {
     affiliation: "AI Innovation Hub · Ministry of Defence Health Services",
     biography: [
         [
-            { text: "I am an AI Research Engineer at the " },
+            { text: "I am a Lecturer in Computer Science and Engineering at " },
+            { href: "https://cse.bracu.ac.bd/", text: "BRAC University" },
+            { text: " and an AI Research Engineer at the " },
             {
                 text: "AI Innovation Hub, Ministry of Defence Health Services",
             },
@@ -29,7 +31,7 @@ export const academicProfile: AcademicProfile = {
         ],
         [
             {
-                text: "More broadly, I am interested in building reliable and responsible multimodal intelligent systems that can reason, interact, collaborate with people, and operate safely in consequential real-world environments, particularly high-stakes domains such as healthcare. I earned my BSc in Computer Science & Engineering from ",
+                text: "My work on speech assessment, Parkinson’s screening, and uncertainty in vision-language models has shaped how I think about evaluating AI with clinicians and in real-world settings. I earned my BSc in Computer Science & Engineering from ",
             },
             { href: "https://www.buet.ac.bd/", text: "BUET" },
             {
@@ -74,7 +76,7 @@ export const academicProfile: AcademicProfile = {
         "AI for Healthcare & High-Stakes Domains",
     ],
     researchStatement:
-        "I am interested in building reliable and responsible multimodal intelligent systems that can reason, interact, collaborate with people, and operate safely in consequential real-world environments, particularly high-stakes domains such as healthcare.",
+        "I aim to build reliable, human-centered multimodal AI that learns how complex systems change over time from fragmented observations and recognizes when it needs more evidence or human judgment. Healthcare is my primary application, with broader interests in other high-stakes settings.",
     role: "AI Research Engineer",
     scholarUrl: "https://scholar.google.com/citations?user=nDhZSTQAAAAJ",
     status: "Open to Fall 2027 PhD opportunities",
@@ -82,18 +84,18 @@ export const academicProfile: AcademicProfile = {
 
 export const academicUpdates: AcademicUpdate[] = [
     {
-        category: "Upcoming",
+        category: "Teaching role",
         content: [
-            { text: "Joining " },
-            { href: "https://www.bracu.ac.bd/", text: "BRAC University" },
-            { text: " as a Lecturer." },
+            { text: "Joined " },
+            { href: "https://cse.bracu.ac.bd/", text: "BRAC University" },
+            { text: " as a Lecturer in Computer Science and Engineering." },
         ],
-        date: "Oct 2026",
+        date: "Sep 2026",
     },
     {
         category: "Acceptance",
         content: [
-            { href: "https://arxiv.org/abs/2604.06191", text: "Harf-Speech" },
+            { href: "https://www.isca-archive.org/interspeech_2026/azad26_interspeech.html", text: "Harf-Speech" },
             { text: " accepted at Interspeech 2026." },
         ],
         date: "Jun 2026",
@@ -244,7 +246,7 @@ const researchWorks: ResearchWork[] = [
             },
         ),
         authorship: "First author",
-        citation: "Azad, A., Shanto, M. S. H., Hossain, M. S., Alwuqaysi, B., Boughorbel, S., Bokhari, Y., Aljouie, A., Sindi, A. O., & Hoque, E. (2026). Harf-Speech: A Clinically Aligned Framework for Arabic Phoneme-Level Speech Assessment. Accepted at Interspeech 2026.",
+        citation: "Azad, A., Shanto, M. S. H., Hossain, M. S., Alwuqaysi, B., Boughorbel, S., Bokhari, Y., Aljouie, A., Sindi, A. O., & Hoque, E. (2026). Harf-Speech: A Clinically Aligned Framework for Arabic Phoneme-Level Speech Assessment. Proc. Interspeech 2026, 7538–7542. https://doi.org/10.21437/Interspeech.2026-3472",
         description: [
             { text: "Developed a modular, " },
             { isEmphasized: true, text: "clinically aligned Arabic pronunciation-assessment framework" },
@@ -260,14 +262,16 @@ const researchWorks: ResearchWork[] = [
             src: "/images/publications/harf-speech.webp",
         },
         links: [
+            { href: "https://www.isca-archive.org/interspeech_2026/azad26_interspeech.html", label: "Paper" },
+            { href: "https://www.isca-archive.org/interspeech_2026/azad26_interspeech.pdf", label: "PDF" },
             { href: "https://arxiv.org/abs/2604.06191", label: "arXiv" },
-            { href: "https://arxiv.org/pdf/2604.06191", label: "PDF" },
         ],
         publicationDate: "September 2026",
         slug: "harf-speech",
+        status: "Selected for oral presentation",
         title: "Harf-Speech: A Clinically Aligned Framework for Arabic Phoneme-Level Speech Assessment",
         venue: {
-            href: "https://www.isca-speech.org/event-5462701",
+            href: "https://www.isca-archive.org/interspeech_2026/azad26_interspeech.html",
             name: "Interspeech 2026",
         },
         venueSignals: [
@@ -331,10 +335,11 @@ const researchWorks: ResearchWork[] = [
         ],
         publicationDate: "May 2026",
         slug: "digital-harf",
+        status: "Preprint",
         title: "Digital Harf: A Clinically Integrated Multimodal AI System for Pervasive Arabic Speech and Language Therapy",
         venue: {
-            href: "https://chi2027.acm.org/",
-            name: "Submitted to CHI 2027",
+            href: "https://arxiv.org/abs/2607.27212",
+            name: "Submitted to Communications Medicine (Nature Portfolio)",
         },
     },
     {
@@ -643,7 +648,19 @@ export const academicExperience: AcademicExperience[] = [
     {
         description: [
             [
-                { isEmphasized: true, text: "Co-develop " },
+                { text: "Teach Compiler Design, Numerical Methods, and Object-Oriented Programming, and develop lectures, assessments, and learning materials." },
+            ],
+        ],
+        institution: "Department of Computer Science and Engineering, BRAC University",
+        institutionUrl: "https://cse.bracu.ac.bd/",
+        location: "Dhaka, Bangladesh",
+        period: "Sep 2026 — Present",
+        role: "Lecturer",
+    },
+    {
+        description: [
+            [
+                { isEmphasized: true, text: "Co-developed " },
                 { href: "https://digitalharf.modhs.med.sa/", text: "Digital Harf" },
                 {
                     text: ", a multimodal AI platform for Arabic speech and language assessment and intervention, with clinical teams across MODHS medical centers.",
@@ -652,17 +669,16 @@ export const academicExperience: AcademicExperience[] = [
             [
                 { isEmphasized: true, text: "Co-designed the platform’s randomized clinical trial" },
                 {
-                    text: ", including the study protocol, IRB and SFDA approvals, and therapist training; coordinate the ",
+                    text: ", including the study protocol, IRB and SFDA approvals, and therapist training. Helped coordinate the ",
                 },
                 { isEmphasized: true, text: "ongoing clinical evaluation" },
                 { text: "." },
             ],
             [
-                { isEmphasized: true, text: "Conduct research from Digital Harf" },
-                { text: ", including " },
-                { href: "https://arxiv.org/abs/2604.06191", text: "Harf-Speech" },
+                { text: "Developed and evaluated " },
+                { href: "https://www.isca-archive.org/interspeech_2026/azad26_interspeech.html", text: "Harf-Speech" },
                 {
-                    text: " (Interspeech 2026), which develops and evaluates an ",
+                    text: " (Interspeech 2026), an ",
                 },
                 { isEmphasized: true, text: "Arabic phoneme-level pronunciation assessment method" },
                 { text: " against speech-language pathologists’ ratings." },
@@ -699,13 +715,19 @@ export const academicExperience: AcademicExperience[] = [
 export const education: Education[] = [
     {
         degree: "B.Sc. in Computer Science and Engineering",
-        details: ["CGPA 3.91 / 4.00", "Top 10%", "Dean’s List · three consecutive years"],
+        details: ["CGPA 3.91 / 4.00", "Dean’s List · three consecutive years"],
         institution: "Bangladesh University of Engineering and Technology (BUET)",
         period: "Feb 2020 — Mar 2025",
     },
 ];
 
 export const selectedHonors: Honor[] = [
+    {
+        detail: "Interview on my AI-in-healthcare work at Saudi Arabia’s Ministry of Defence",
+        href: "https://www.thedailystar.net/campus/interviews/news/buet-graduates-contributions-ai-healthcare-saudi-arabias-defence-ministry",
+        title: "Featured in The Daily Star",
+        year: "2025",
+    },
     {
         detail: "Beyond Accuracy · AI in Healthcare Conference",
         href: "https://link.springer.com/chapter/10.1007/978-3-032-00652-3_3",
@@ -721,7 +743,12 @@ export const selectedHonors: Honor[] = [
     {
         detail: "AI in Medicine · 52nd Annual National Conference of the Ophthalmological Society of Bangladesh",
         href: "https://osb.org.bd/",
-        title: "Invited Talk",
+        title: "Invited Speaker & Session Co-Chair",
+        year: "2025",
+    },
+    {
+        detail: "Python for Scientific Research · MRS Student Society, University of Dhaka",
+        title: "Workshop Speaker",
         year: "2025",
     },
     {
@@ -729,12 +756,6 @@ export const selectedHonors: Honor[] = [
         href: "https://www.computer.org/volunteering/awards/scholarships/merwin",
         title: "Richard E. Merwin Student Scholarship",
         year: "2023",
-    },
-    {
-        detail: "Bangladesh University of Engineering and Technology",
-        href: "https://www.buet.ac.bd/",
-        title: "Dean’s List Student Award · three consecutive years",
-        year: "2022–24",
     },
 ];
 

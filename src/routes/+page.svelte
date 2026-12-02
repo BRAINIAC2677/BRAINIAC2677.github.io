@@ -11,10 +11,10 @@
 </script>
 
 <svelte:head>
-    <title>Asif Azad · AI Research Engineer</title>
+    <title>Asif Azad · AI Research Engineer & Lecturer</title>
     <meta
         name="description"
-        content="Asif Azad is an AI research engineer working on responsible and trustworthy AI for high-stakes domains, especially healthcare."
+        content="Asif Azad is an AI research engineer and BRAC University lecturer working on reliable, human-centered multimodal AI for healthcare and other high-stakes settings."
     />
 </svelte:head>
 
