@@ -331,7 +331,7 @@ const researchWorks: ResearchWork[] = [
         ],
         links: [
             { href: "https://arxiv.org/abs/2607.27212", label: "arXiv" },
-            { href: "https://digitalharf.modhs.med.sa/", label: "Project" },
+            { href: "https://digitalharf.me/", label: "Project" },
         ],
         publicationDate: "May 2026",
         slug: "digital-harf",
@@ -661,7 +661,7 @@ export const academicExperience: AcademicExperience[] = [
         description: [
             [
                 { isEmphasized: true, text: "Co-developed " },
-                { href: "https://digitalharf.modhs.med.sa/", text: "Digital Harf" },
+                { href: "https://digitalharf.me/", text: "Digital Harf" },
                 {
                     text: ", a multimodal AI platform for Arabic speech and language assessment and intervention, with clinical teams across MODHS medical centers.",
                 },
